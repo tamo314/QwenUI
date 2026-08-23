@@ -1,0 +1,41 @@
+# Python Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python Cache & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Models & HuggingFace Cache
+models/
+.cache/
+*.gguf
+*.bin
+*.safetensors
+*.pt
+*.onnx
+
+# Binary & Compiled files (llama.cpp binaries)
+bin/
+*.exe
+*.dll
+
+# App Data, Conversations, User Logs & Outputs
+conversations/
+novels/
+config.json
+*.log
+log.txt
+test_log.txt
+
+# Editor & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
